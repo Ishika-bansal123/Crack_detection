@@ -1,0 +1,9 @@
+streamlit
+torch
+torchvision
+segmentation-models-pytorch
+albumentations
+timm
+opencv-python-headless
+numpy
+pillow
